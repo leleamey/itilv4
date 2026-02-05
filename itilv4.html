@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITIL® 4 Basics – Beginner Friendly Guide</title>
+  <meta name="description" content="Single-page, beginner-friendly ITIL 4 guide with clean modern design. Learn ITIL V4 step by step." />
+  <style>
+    :root{
+      --primary:#2563eb;     /* blue */
+      --accent:#22c55e;      /* green */
+      --dark:#0f172a;        /* slate */
+      --muted:#64748b;       /* gray */
+      --bg:#f8fafc;          /* light */
+      --card:#ffffff;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Arial, sans-serif;
+      background:var(--bg);
+      color:#1f2937;
+      line-height:1.7;
+    }
+
+    /* ---------- HEADER ---------- */
+    header{
+      background:linear-gradient(135deg,var(--primary),#1e40af);
+      color:#fff;
+      padding:80px 20px 60px;
+      text-align:center;
+    }
+
+    header h1{
+      margin:0;
+      font-size:clamp(2rem,4vw,3rem);
+      letter-spacing:0.3px;
+    }
+
+    header p{
+      max-width:820px;
+      margin:18px auto 0;
+      font-size:1.15rem;
+      opacity:0.95;
+    }
+
+    /* ---------- NAV ---------- */
+    nav{
+      position:sticky;
+      top:0;
+      background:#ffffffcc;
+      backdrop-filter: blur(8px);
+      border-bottom:1px solid #e5e7eb;
+      z-index:100;
+    }
+
+    nav ul{
+      list-style:none;
+      margin:0;
+      padding:12px 20px;
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:var(--dark);
+      font-weight:600;
+      font-size:0.95rem;
+    }
+
+    nav a:hover{color:var(--primary)}
+
+    /* ---------- LAYOUT ---------- */
+    .container{
+      max-width:1150px;
+      margin:auto;
+      padding:50px 20px;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:16px;
+      padding:32px;
+      margin-bottom:34px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .card h2{
+      margin-top:0;
+      color:var(--primary);
+      font-size:1.6rem;
+    }
+
+    .card p{color:#374151}
+
+    .card ul{
+      padding-left:20px;
+      margin:12px 0 0;
+    }
+
+    .card li{margin:6px 0}
+
+    .step{
+      display:inline-block;
+      background:var(--accent);
+      color:#064e3b;
+      font-weight:700;
+      font-size:0.75rem;
+      padding:4px 10px;
+      border-radius:999px;
+      margin-bottom:12px;
+    }
+
+    .highlight{
+      background:#eef2ff;
+      border-left:5px solid var(--primary);
+      padding:16px 18px;
+      margin-top:18px;
+      border-radius:10px;
+      font-size:0.95rem;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:18px;
+      margin-top:14px;
+    }
+
+    .mini{
+      background:#f1f5f9;
+      border-radius:12px;
+      padding:18px;
+    }
+
+    .mini strong{color:var(--dark)}
+
+    /* ---------- FOOTER ---------- */
+    footer{
+      background:var(--dark);
+      color:#c7d2fe;
+      text-align:center;
+      padding:28px 16px;
+    }
+
+    footer p{margin:6px 0;font-size:0.9rem}
+
+    /* ---------- MOBILE ---------- */
+    @media (max-width:600px){
+      .card{padding:24px}
+      nav ul{gap:12px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ITIL® 4 Basics</h1>
+  <p>A clean, single-page guide that explains ITIL V4 fundamentals step by step — designed especially for beginners in IT Service Management.</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#intro">ITSM</a></li>
+    <li><a href="#itil">ITIL 4</a></li>
+    <li><a href="#svs">SVS</a></li>
+    <li><a href="#dimensions">4 Dimensions</a></li>
+    <li><a href="#principles">Principles</a></li>
+    <li><a href="#practices">Practices</a></li>
+  </ul>
+</nav>
+
+<main class="container">
+
+  <section id="intro" class="card">
+    <span class="step">STEP 1</span>
+    <h2>Introduction to IT Service Management (ITSM)</h2>
+    <p>IT Service Management (ITSM) is the practice of designing, delivering, managing, and improving IT services so that they meet business needs and create value for customers.</p>
+    <div class="highlight">
+      <strong>Simple example:</strong> Email, VPN access, cloud services, and ticketing systems are all IT services managed through ITSM.
+    </div>
+  </section>
+
+  <section id="itil" class="card">
+    <span class="step">STEP 2</span>
+    <h2>What is ITIL 4?</h2>
+    <p>ITIL (Information Technology Infrastructure Library) is a globally recognized framework that provides best practices for IT Service Management.</p>
+    <ul>
+      <li>Focuses on <strong>value creation</strong></li>
+      <li>Aligns IT with business goals</li>
+      <li>Flexible and adaptable (not rigid rules)</li>
+      <li>Works with Agile, DevOps, and Lean</li>
+    </ul>
+  </section>
+
+  <section id="svs" class="card">
+    <span class="step">STEP 3</span>
+    <h2>Service Value System (SVS)</h2>
+    <p>The ITIL 4 Service Value System shows how all components and activities work together to enable value creation.</p>
+    <div class="grid">
+      <div class="mini"><strong>Guiding Principles</strong><br/>Recommendations that guide decisions</div>
+      <div class="mini"><strong>Governance</strong><br/>Direction and control</div>
+      <div class="mini"><strong>Service Value Chain</strong><br/>Activities to create value</div>
+      <div class="mini"><strong>Practices</strong><br/>Organizational resources</div>
+      <div class="mini"><strong>Continual Improvement</strong><br/>Ongoing enhancement</div>
+    </div>
+  </section>
+
+  <section id="dimensions" class="card">
+    <span class="step">STEP 4</span>
+    <h2>Four Dimensions of Service Management</h2>
+    <ul>
+      <li><strong>Organizations & People</strong> – Roles, skills, culture</li>
+      <li><strong>Information & Technology</strong> – Tools, data, automation</li>
+      <li><strong>Partners & Suppliers</strong> – Vendors and contracts</li>
+      <li><strong>Value Streams & Processes</strong> – How work flows end to end</li>
+    </ul>
+  </section>
+
+  <section id="principles" class="card">
+    <span class="step">STEP 5</span>
+    <h2>ITIL 4 Guiding Principles</h2>
+    <ul>
+      <li>Focus on value</li>
+      <li>Start where you are</li>
+      <li>Progress iteratively with feedback</li>
+      <li>Collaborate and promote visibility</li>
+      <li>Think and work holistically</li>
+      <li>Keep it simple and practical</li>
+      <li>Optimize and automate</li>
+    </ul>
+  </section>
+
+  <section id="practices" class="card">
+    <span class="step">STEP 6</span>
+    <h2>Key ITIL Practices (Beginner Focus)</h2>
+    <ul>
+      <li>Incident Management – Restore service quickly</li>
+      <li>Problem Management – Prevent recurring incidents</li>
+      <li>Change Enablement – Control changes safely</li>
+      <li>Service Request Management – Handle user requests</li>
+      <li>Service Level Management – Manage SLAs and expectations</li>
+      <li>Asset & Configuration Management – Track IT assets</li>
+    </ul>
+    <div class="highlight">
+      <strong>Beginner tip:</strong> Understand the purpose of each practice instead of memorizing definitions.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>ITIL® 4 Beginner Guide</p>
+  <p>Single-page • Mobile-friendly • No backend required</p>
+</footer>
+
+</body>
+</html>
